@@ -1,0 +1,81 @@
+name: roznama_companion
+description: "A wonderful journal, scanner, and reminder companion app inspired by Roznama."
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.5.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  provider: ^6.1.5
+  shared_preferences: ^2.5.3
+  intl: any
+  uuid: ^4.5.1
+  mobile_scanner: ^5.2.3
+  image_picker: ^1.1.2
+  share_plus: ^10.1.4
+
+dev_dependencies:
+  flutter_launcher_icons: ^0.14.4
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/factory/
+    - assets/clone/
+    - assets/clone/assets/Animation/
+    - assets/clone/NativeAssetsManifest.json
+    - assets/clone/assets/Animation/add_favorite.json
+    - assets/clone/assets/Animation/alarm.json
+    - assets/clone/assets/Animation/book0.json
+    - assets/clone/assets/Animation/book1.json
+    - assets/clone/assets/Animation/book2.json
+    - assets/clone/assets/Animation/book3.json
+    - assets/clone/assets/Animation/bookmark.json
+    - assets/clone/assets/Animation/bubble-explosion.json
+    - assets/clone/assets/Animation/calories.json
+    - assets/clone/assets/Animation/click.json
+    - assets/clone/assets/Animation/close.json
+    - assets/clone/assets/Animation/confetti.json
+    - assets/clone/assets/Animation/dark_mood.json
+    - assets/clone/assets/Animation/delete.json
+    - assets/clone/assets/Animation/doctors.json
+    - assets/clone/assets/Animation/emojies_1.json
+    - assets/clone/assets/Animation/emojies_2.json
+    - assets/clone/assets/Animation/emojies_3.json
+    - assets/clone/assets/Animation/emojies_4.json
+    - assets/clone/assets/Animation/emojies_5.json
+    - assets/clone/assets/Animation/emojies_6.json
+    - assets/clone/assets/Animation/home_add.json
+    - assets/clone/assets/Animation/indicator2.json
+    - assets/clone/assets/Animation/layer.json
+    - assets/clone/assets/Animation/list.json
+    - assets/clone/assets/Animation/login.json
+    - assets/clone/assets/Animation/notifications_off.json
+    - assets/clone/assets/Animation/notifications_on.json
+    - assets/clone/assets/Animation/nowifi.json
+    - assets/clone/assets/Animation/on_off.json
+    - assets/clone/assets/Animation/period.json
+    - assets/clone/assets/Animation/pregnancy.json
+    - assets/clone/assets/Animation/restart.json
+    - assets/clone/assets/Animation/sand.json
+    - assets/clone/assets/Animation/search_icon.json
+    - assets/clone/assets/Animation/setting.json
+    - assets/clone/assets/Animation/setting_icon.json
+    - assets/clone/assets/Animation/share.json
+    - assets/clone/assets/Animation/share2.json
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/icon/app_icon.png"
+  adaptive_icon_background: "#1A237E"
+  adaptive_icon_foreground: "assets/icon/app_icon_fg.png"
+  min_sdk_android: 21
